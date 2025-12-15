@@ -1,0 +1,2 @@
+file /content/data/brown-dev.txt: 5734 sentences, 126831 words, 6337 OOVs
+0 zeroprobs, logprob= -323992 ppl= 368.741 ppl1= 488.501

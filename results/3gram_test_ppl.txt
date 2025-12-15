@@ -1,0 +1,2 @@
+file /content/data/brown-test.txt: 14334 sentences, 305056 words, 18639 OOVs
+0 zeroprobs, logprob= -786362 ppl= 411.775 ppl1= 556.562
